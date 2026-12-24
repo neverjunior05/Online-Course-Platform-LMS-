@@ -1,0 +1,6 @@
+{
+  "name": "Cadence",
+  "description": "Interactive online course platform focused on student engagement, visual lessons, multi-format quizzes, and fluid motion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
